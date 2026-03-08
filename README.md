@@ -5,9 +5,7 @@
 
 
 ![Terraform](https://img.shields.io/badge/Terraform-1.7-blue)
-
 ![Azure](https://img.shields.io/badge/Azure-Cloud-blue)
-
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 
