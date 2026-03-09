@@ -23,12 +23,15 @@ Virtual Network
 ## Technologies
 
 Terraform
+
 Microsoft Azure
 
 ## Deployment
 
 terraform init
+
 terraform plan
+
 terraform apply
 
 ## Security considerations
