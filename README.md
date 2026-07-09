@@ -34,3 +34,8 @@ terraform plan
 
 terraform apply
 
+## Security considerations
+- Infrastructure deployed using Terraform
+- Remote Terraform state stored in Azure Storage
+- Authentication through OIDC federation
+
